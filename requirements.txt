@@ -1,0 +1,4 @@
+coqui-tts
+torch
+torchaudio
+gradio
